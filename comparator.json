@@ -1,0 +1,9 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "Solution",
+  "theorem_names": [
+    "Erdos265.erdos_265.variants.folklore_irrational",
+    "Erdos265.erdos_265.variants.folklore_upper_bound"
+  ],
+  "enable_nanoda": false
+}
