@@ -5,5 +5,10 @@
     "Erdos265.erdos_265.variants.folklore_irrational",
     "Erdos265.erdos_265.variants.folklore_upper_bound"
   ],
-  "enable_nanoda": false
+  "enable_nanoda": false,
+  "permitted_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ]
 }
